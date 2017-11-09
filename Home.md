@@ -32,7 +32,7 @@ The intuitive behavior should be:
 
 ### search. does it work?
 
-### if a class doesn't have any methods, you cannot right-click it.
+### if a class doesn't have any methods, you cannot right-click it. (at which point of time?)
 
 
 
